@@ -1,23 +1,16 @@
-# --- Core Deep Learning & ML ---
-tensorflow>=2.10.0
-numpy>=1.23.0
-pandas>=1.5.0
-scikit-learn>=1.1.0
+# Tested on Python 3.14, TensorFlow 2.22.1, Keras 3.16
+# (Ubuntu 26.04, RTX 4050 Laptop 6 GB)
+#
+# The [and-cuda] extra is mandatory for GPU training: plain `tensorflow`
+# has been CPU-only since 2.16. Keras 3 arrives as a TensorFlow dependency.
+tensorflow[and-cuda]>=2.16
 
-# --- Computer Vision & Image Processing ---
-opencv-python>=4.6.0
-Pillow>=9.2.0
-matplotlib>=3.6.0
+numpy>=1.26
+scikit-learn>=1.4        # classification_report, confusion_matrix
+matplotlib>=3.8          # confusion matrices and training curves
+pillow>=10.0             # image loading
 
-# --- Backend & API Services ---
-fastapi>=0.85.0
-uvicorn>=0.18.0
-python-multipart>=0.0.5
-
-# --- Visualization & Explainability (XAI) ---
-tf-keras-vis>=0.8.0
-seaborn>=0.12.0
-
-# --- Utilities ---
-tqdm>=4.64.0
-python-dotenv>=0.21.0
+# notebook.ipynb only
+seaborn>=0.13
+pandas>=2.0
+ipykernel>=6.29

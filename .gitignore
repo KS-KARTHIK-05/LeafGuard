@@ -1,5 +1,32 @@
-dataset.zip
+# Weights never go in git - GitHub hard-rejects files over 100 MB
 *.keras
+*.h5
+*.ckpt
+*.pb
+models/
+
+# Dataset
+plantvillage*/
+*.zip
+
+# NVIDIA NGC container files - not part of this project
+docker-examples/
+nvidia-examples
+NVIDIA_Deep_Learning_Container_License.pdf
+
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
+.env
+
+# Local virtual environment
+.venv/
+
+# Stray README copy
 README(1).md
+
+# Training logs
+logs/
+
+# Local project instructions
+CLAUDE.md
