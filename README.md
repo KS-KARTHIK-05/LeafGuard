@@ -9,7 +9,6 @@ and the single missing function call that invalidated the first version of it.
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.16+-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
 [![Keras](https://img.shields.io/badge/Keras-3-D00000?logo=keras&logoColor=white)](https://keras.io/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4+-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![Models](https://img.shields.io/badge/models-CNN,_CBAM,_CNN--ViT-5A29E4)]()
 [![Best val accuracy](https://img.shields.io/badge/best%20val%20accuracy-0.9928-success)]()
 [![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
