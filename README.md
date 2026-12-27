@@ -3,7 +3,19 @@
 Plant disease classification on PlantVillage — a benchmark of five architectures,
 and the single missing function call that invalidated the first version of it.
 
-**TensorFlow 2.22 / Keras 3 · 38 classes · 54,305 images · RTX 4050 Laptop (6 GB)**
+<div align="center">
+
+[![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.16+-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![Keras](https://img.shields.io/badge/Keras-3-D00000?logo=keras&logoColor=white)](https://keras.io/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4+-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Models](https://img.shields.io/badge/models-CNN,_CBAM,_CNN--ViT-5A29E4)]()
+[![Best val accuracy](https://img.shields.io/badge/best%20val%20accuracy-0.9928-success)]()
+[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+
+</div>
+
+**PlantVillage · 38 classes · 54,305 images · trained on an RTX 4050 Laptop (6 GB)**
 
 ---
 
@@ -264,6 +276,8 @@ python train.py --model efficientnetb0_cbam \
   --data-dir "path/to/plantvillage dataset/color" \
   --epochs 15 --finetune-epochs 10 --batch-size 16 --unfreeze 1000
 ```
+
+Results in this README were produced with Python 3.14.4, TensorFlow 2.22.1 and Keras 3.16.0. The TensorFlow and scikit-learn badges and requirements.txt give the minimum supported versions.
 
 `--unfreeze 1000` exceeds every backbone's layer count, which unfreezes all of
 them. Models: `densenet121`, `resnet50`, `efficientnetb0`,
