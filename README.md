@@ -16,6 +16,8 @@ and the single missing function call that invalidated the first version of it.
 
 **PlantVillage · 38 classes · 54,305 images · trained on an RTX 4050 Laptop (6 GB)**
 
+**[Try the live demo](https://huggingface.co/spaces/KS-Karthik/leafguard)** · [Inference weights on Hugging Face](https://huggingface.co/KS-Karthik/leafguard)
+
 ---
 
 ## Results
@@ -287,6 +289,8 @@ the hybrid.
 Every run writes its own classification report, confusion matrix and history
 CSV, and appends to `results.json`. **`RESULTS.md` is generated from that file
 and is never edited by hand** — every figure in this README traces to it.
+
+Stripped inference copies of the three models served by the demo are published at [KS-Karthik/leafguard](https://huggingface.co/KS-Karthik/leafguard) and served by the demo Space.
 
 ---
 
