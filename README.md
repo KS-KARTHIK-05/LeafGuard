@@ -341,6 +341,8 @@ support imbalance is reported rather than corrected.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT covers the code in this repository. See [LICENSE](LICENSE).
+
+Figures and example images derived from PlantVillage remain under the dataset's own licence, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 Built by **Karthik K S** · [GitHub](https://github.com/KS-KARTHIK-05) · [LinkedIn](https://www.linkedin.com/in/karthik-ks-1k/)
